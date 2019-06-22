@@ -19,3 +19,5 @@ https://www.tjscientific.com/2017/08/16/computationally-calculating-strike-and-d
 https://www.geosociety.org/datarepository/2012/2012302_Strike_Dip_Spreadsheet.xls
 
 Nicholson, W. K. (2006). Linear Algebra with Applications. Toronto, ON: McGraw-Hill Ryerson.
+
+https://github.com/lachlangrose/GeoTrace
