@@ -1,5 +1,6 @@
-#Useful References
-##Lineaments
+## Useful References
+### Lineaments
+
 A. C. DineshVipin Joseph MarkoseKallesh Danappa JayappaKallesh Danappa Jayappa (2013)
 Linfo – a visual basic program for lineament density, frequency and intersection density analysis
 October 2013. Earth Science Informatics 7(3)
