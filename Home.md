@@ -12,3 +12,10 @@ Computers & Geosciences 36(8):1081-1090
 Antonio M Casas, Angel L Cortés, Adolfo Maestro, M.Asunción Soriano, ... Javier Bernal (2000). 
 LINDENS: A program for lineament length and density analysis
 Computer & Geosciences 36: 1011-1022
+
+###Computationally calculating strike and dip from 3 points
+https://www.tjscientific.com/2017/08/16/computationally-calculating-strike-and-dip-from-3-points/
+https://www.tjscientific.com/2017/08/16/computationally-calculating-strike-and-dip-from-3-points/
+https://www.geosociety.org/datarepository/2012/2012302_Strike_Dip_Spreadsheet.xls
+
+Nicholson, W. K. (2006). Linear Algebra with Applications. Toronto, ON: McGraw-Hill Ryerson.
