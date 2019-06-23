@@ -20,4 +20,6 @@ https://www.geosociety.org/datarepository/2012/2012302_Strike_Dip_Spreadsheet.xl
 
 Nicholson, W. K. (2006). Linear Algebra with Applications. Toronto, ON: McGraw-Hill Ryerson.
 
+https://pvanb.wordpress.com/2014/07/01/sampling-raster-values-at-point-locations-in-qgis-an-update/
+
 https://github.com/lachlangrose/GeoTrace
