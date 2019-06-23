@@ -23,3 +23,9 @@ Nicholson, W. K. (2006). Linear Algebra with Applications. Toronto, ON: McGraw-H
 https://pvanb.wordpress.com/2014/07/01/sampling-raster-values-at-point-locations-in-qgis-an-update/
 
 https://github.com/lachlangrose/GeoTrace
+
+### Logistic Regression
+https://towardsdatascience.com/building-a-logistic-regression-in-python-301d27367c24
+https://www.datacamp.com/community/tutorials/understanding-logistic-regression-python
+https://medium.com/@anishsingh20/logistic-regression-in-python-423c8d32838b
+https://pro.arcgis.com/es/pro-app/tool-reference/spatial-statistics/how-glr-works.htm
