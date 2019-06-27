@@ -29,3 +29,4 @@ https://towardsdatascience.com/building-a-logistic-regression-in-python-301d2736
 https://www.datacamp.com/community/tutorials/understanding-logistic-regression-python
 https://medium.com/@anishsingh20/logistic-regression-in-python-423c8d32838b
 https://pro.arcgis.com/es/pro-app/tool-reference/spatial-statistics/how-glr-works.htm
+https://www.youtube.com/watch?v=xugjARegisk
