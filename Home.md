@@ -36,3 +36,8 @@ https://www.datacamp.com/community/tutorials/understanding-logistic-regression-p
 https://medium.com/@anishsingh20/logistic-regression-in-python-423c8d32838b
 https://pro.arcgis.com/es/pro-app/tool-reference/spatial-statistics/how-glr-works.htm
 https://www.youtube.com/watch?v=xugjARegisk
+
+#### Equal Area Logistic Regression. Agterberg (1974), Chung (1978) and Chung and Agter-
+berg (1980)
+#### Weigthed Area Logistic Regression. Agterberg (1992a, 1992b) and Agterberg
+et al. (1993)
