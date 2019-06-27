@@ -13,6 +13,10 @@ Antonio M Casas, Angel L Cortés, Adolfo Maestro, M.Asunción Soriano, ... Javie
 LINDENS: A program for lineament length and density analysis
 Computer & Geosciences 36: 1011-1022
 
+Mauro Alberti (2019) GIS analysis of geological surfaces orientations: the qgSurf plugin for QGIS
+DOI: 10.7287/peerj.preprints.27694v1. LicenseCC BY 4.0. Project: geoSurfDEM
+file:///home/gabriel/Descargas/peerj-preprints-27694.pdf
+
 ### Computationally calculating strike and dip from 3 points
 https://www.tjscientific.com/2017/08/16/computationally-calculating-strike-and-dip-from-3-points/
 https://www.tjscientific.com/2017/08/16/computationally-calculating-strike-and-dip-from-3-points/
