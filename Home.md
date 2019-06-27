@@ -13,8 +13,7 @@ Antonio M Casas, Angel L Cortés, Adolfo Maestro, M.Asunción Soriano, ... Javie
 LINDENS: A program for lineament length and density analysis
 Computer & Geosciences 36: 1011-1022
 
-Mauro Alberti (2019) GIS analysis of geological surfaces orientations: the qgSurf plugin for QGIS
-DOI: 10.7287/peerj.preprints.27694v1. LicenseCC BY 4.0. Project: geoSurfDEM
+
 
 
 ### Computationally calculating strike and dip from 3 points
@@ -27,6 +26,9 @@ Nicholson, W. K. (2006). Linear Algebra with Applications. Toronto, ON: McGraw-H
 https://pvanb.wordpress.com/2014/07/01/sampling-raster-values-at-point-locations-in-qgis-an-update/
 
 https://github.com/lachlangrose/GeoTrace
+
+Mauro Alberti (2019) GIS analysis of geological surfaces orientations: the qgSurf plugin for QGIS
+DOI: 10.7287/peerj.preprints.27694v1. LicenseCC BY 4.0. Project: geoSurfDEM
 
 ### Logistic Regression
 https://towardsdatascience.com/building-a-logistic-regression-in-python-301d27367c24
