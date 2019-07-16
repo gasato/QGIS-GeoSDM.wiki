@@ -41,3 +41,18 @@ https://www.youtube.com/watch?v=xugjARegisk
 berg (1980)
 #### Weigthed Area Logistic Regression. Agterberg (1992a, 1992b) and Agterberg
 et al. (1993)
+
+### Expert Systems
+
+Katz, SS. 1991. Emulating the prospector expert system with a raster GIS. Computer & Geosciences V 7, n 7, pp. 1033-1050, 1991.
+
+https://www.slideshare.net/ahmadhussein45/expert-system-with-python-1
+
+https://www.slideshare.net/ahmadhussein45/expert-system-with-python-2
+
+Miller, B.  1993. OBJECT-ORIENTED EXPERT SYSTEMS AND THEIR APPLICATIONS TO SEDIMENTARY BASIN ANALYSIS. U.S. GEOLOGICAL SURVEY BULLETIN 2048. https://pubs.usgs.gov/bul/2048/report.pdf
+
+Miller, B.  1995. GEOPLAY, A Knowledge-Based Expert System-A Model for Exploration Play Analysis. U.S. GEOLOGICAL SURVEY Bulletin 2118. https://pubs.usgs.gov/bul/2118/report.pdf
+
+Seubert, B.W. 2012. Works flows for Play Fairway mapping using generic GIS methods.
+
