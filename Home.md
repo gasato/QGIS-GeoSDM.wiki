@@ -21,6 +21,11 @@ https://towardsdatascience.com/canny-edge-detection-step-by-step-in-python-compu
 
 https://scikit-image.org/docs/dev/auto_examples/edges/plot_canny.html
 
+#### Hough Transform
+https://scikit-image.org/docs/dev/auto_examples/edges/plot_line_hough_transform.html
+
+https://scikit-image.org/docs/dev/auto_examples/edges/plot_circular_elliptical_hough_transform.html?highlight=hough%20transform
+
 ### Computationally calculating strike and dip from 3 points
 https://www.tjscientific.com/2017/08/16/computationally-calculating-strike-and-dip-from-3-points/
 https://www.tjscientific.com/2017/08/16/computationally-calculating-strike-and-dip-from-3-points/
