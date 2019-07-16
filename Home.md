@@ -13,8 +13,13 @@ Antonio M Casas, Angel L Cortés, Adolfo Maestro, M.Asunción Soriano, ... Javie
 LINDENS: A program for lineament length and density analysis
 Computer & Geosciences 36: 1011-1022
 
+#### Canny Edge Detection Algorithm
 
+http://www.pcigeomatics.com/geomatica-help/references/pciFunction_r/python/P_line.html
 
+https://towardsdatascience.com/canny-edge-detection-step-by-step-in-python-computer-vision-b49c3a2d8123
+
+https://scikit-image.org/docs/dev/auto_examples/edges/plot_canny.html
 
 ### Computationally calculating strike and dip from 3 points
 https://www.tjscientific.com/2017/08/16/computationally-calculating-strike-and-dip-from-3-points/
