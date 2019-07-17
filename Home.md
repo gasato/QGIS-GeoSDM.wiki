@@ -41,6 +41,11 @@ Mauro Alberti (2019) GIS analysis of geological surfaces orientations: the qgSur
 DOI: 10.7287/peerj.preprints.27694v1. LicenseCC BY 4.0. Project: geoSurfDEM
 
 ### Logistic Regression
+
+An Introduction to Logistic RegressionAnalysis and Reporting
+
+https://datajobs.com/data-science-repo/Logistic-Regression-[Peng-et-al].pdf
+
 https://towardsdatascience.com/building-a-logistic-regression-in-python-301d27367c24
 https://www.datacamp.com/community/tutorials/understanding-logistic-regression-python
 https://medium.com/@anishsingh20/logistic-regression-in-python-423c8d32838b
