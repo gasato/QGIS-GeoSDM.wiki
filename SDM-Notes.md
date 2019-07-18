@@ -74,3 +74,29 @@ Dir_Prox
 
 Enter the name of the output directional proximity raster. An output value of -1 indicates the cell is outside the directional window. For analyses, it might be useful to reclassify the proximity values so -1 is larger than any value; then cumulative ascending weights can easily be calculated.
 
+## Feature Proximity
+
+This tool creates a raster for addressing questions having to do with proximity to a selected set of points, lines, or polygons feature from a shapefile. This tool allows the user to select a subset of the features from a shapefile and then to calculate the distance from the selected features, where distance is rescaled into some appropriate distance units.
+
+## Rank Difference
+
+This tool is used to identify where two models have classes that are the same and different. To map these difference, this tool creates a integer raster of the ranked difference betwen two response themes. The tool defaults to the classification used in the TOC for the inputs and assumes that both response rasters have the same number of classes.
+
+## Raster Proximity
+
+This tool creates a raster for addressing questions having to do with proximity to a selected set of points, lines, or polygons feature from a shapefile. This tool allows the user to select a subset of the features from a shapefile and then to calculate the distance from the selected features, where distance is rescaled into some appropriate distance units.
+
+## Logistic Regression
+
+This tool is a useful complement to Weights-of-Evidence Calculate Response tool as Logistic Regression does not make the assumption of conditional independence of the evidence with regards to the training sites. Using the evidence and assocaited weights tables, this tool creates the outputs the response and standard deviation rasters. The calculations are based on the Gen_Class attribute in the weights table and the type of evidence.
+
+## Training Sites Reduction
+
+Reduce number of training sites by random subset of sites or by thinning to one cell per unit areas. This supports the Weights of Evidence assumption that there is one training point per unit cell. Sites are first selected to be within the current mask, then selected by the selected methods.
+
+The Map Display must be refreshed after running this tool in order to display the selected set.
+
+
+
+
+
