@@ -38,5 +38,8 @@ OUPUT: MultiLineString? (polyline)
 
 ### Pseudo code
 
+## Check Data Areas
+
+This tool reports the area of the input Evidence rasters. Use this tool to confirm that the evidence rastes is properly cliipped to the Study Area. Note that slight differences in areas can occur due to differences in cell size or origin. Small differences, less than a few percent, can be ignored. An evidence raster with considerably larger area than the study area can distort the weights considerably. The Environment parameters for an SDM model should all be set before running this tool. See the Help for the Calculate Weights tool for details on the Environment parameters.
 
 
